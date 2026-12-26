@@ -71,7 +71,8 @@ jobs:
         with:
           ref: ${{ needs.tag.outputs.tag }}
           persist-credentials: "false"
-      - uses: dtolnay/rust-toolchain@4be7066ada62dd38de10e7b70166bc74ed198c30 # stable branch head
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
+        with: { toolchain: stable }
       - name: Add target
         shell: bash
         env:
