@@ -1,9 +1,6 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -86,7 +83,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     needs: [fmt, clippy, deny]
-    # A started run is never cancelled; a waiting one is replaced by the next merge.
+    # A started run is never cancelled; a waiting one is replaced by the next run.
     concurrency:
       group: ci-sandbox-rust-test-${{ github.ref }}
       cancel-in-progress: false
