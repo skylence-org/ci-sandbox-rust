@@ -22,3 +22,5 @@ Prereqs on PATH: `lefthook` and `rustfmt`. Clippy, `cargo deny check` and
 `cargo llvm-cov --fail-under-lines 100` run in CI only.
 
 Not a product. Expect force-pushes and churn.
+
+<!-- demo PR to exercise dependency-review + PR-title checks -->
